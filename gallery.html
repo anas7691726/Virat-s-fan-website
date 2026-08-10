@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virat Kohli Gallery</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="/css,file/style.css">
+    <link rel="stylesheet" href="/css,file/gallery.css">
+
+</head>
+
+<body>
+
+
+    <nav>
+
+
+        <h1>Virat Kohli</h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="journey.html">Journey</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="achievements.html">Achievements</a> </li>
+            <li><a href="contact.html">Contact</a> </li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Gallery Images -->
+
+    <section class="gallery-images" data-aos="zoom-in">
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="images/img3.jpg" alt="Virat Kohli">
+                <p>Virat Kohli</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/img.2.jpg" alt="Virat Kohli">
+                <p>Celebrating a Century</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/virat3.jpg" alt="Virat Kohli">
+                <p>Team India Captain</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/8.jpg" alt="Virat Kohli">
+                <p>Batting in Action</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/6.jpg" alt="Virat Kohli">
+                <p>Virat,s💞love </p>
+
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/img4.jpg" alt="Virat Kohli">
+                <p>Match Winner</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/virat1.png" alt="Virat Kohli">
+                <p>T20 World Cup Winner</p>
+            </div>
+            <div class="gallery-item">
+                <img src="images/9.jpg" alt="Virat Kohli">
+                <p>Virat,s Aggression Mode</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Lightbox -->
+
+    <div id="lightbox">
+
+        <span id="close">&times;</span>
+
+        <img id="lightbox-img" src="" alt="">
+
+    </div>
+
+
+     <!------------------- footer  ------------------>
+
+
+  <footer>
+
+    <h2>Virat Kohli</h2>
+
+    <p>Fan Made Website | Designed with HTML, CSS & JavaScript</p>
+
+    <div class="socials">
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+      <a href="#">YouTube</a>
+    </div>
+
+    <p class="copy">&copy; 2026 Virat Kohli Fan Website | All Rights Reserved</p>
+
+  </footer>
+
+
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+
+        const images = document.querySelectorAll(".gallery-item img");
+
+        const lightbox = document.getElementById("lightbox");
+
+        const lightboxImg = document.getElementById("lightbox-img");
+
+        const closeBtn = document.getElementById("close");
+
+        // Image Click
+
+        images.forEach((image) => {
+
+            image.addEventListener("click", () => {
+
+                lightbox.style.display = "flex";
+
+                lightboxImg.src = image.src;
+
+            });
+
+        });
+
+        // Close Button
+
+        closeBtn.addEventListener("click", () => {
+
+            lightbox.style.display = "none";
+
+        });
+
+        // Click Outside Image
+
+        lightbox.addEventListener("click", (e) => {
+
+            if (e.target === lightbox) {
+
+                lightbox.style.display = "none";
+
+            }
+
+        });
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+
+    </script>
+
+</body>
+
+</html>

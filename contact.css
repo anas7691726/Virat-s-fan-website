@@ -1,0 +1,128 @@
+/* Contact Hero */
+
+.contact-hero{
+    height:60vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("images/virat3.jpg");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.contact-overlay{
+    max-width:700px;
+}
+
+.contact-overlay h1{
+    font-size:60px;
+    color:#ffd700;
+    margin-bottom:20px;
+}
+
+.contact-overlay p{
+    font-size:20px;
+    line-height:1.8;
+    color:white;
+}
+
+/* Contact Section */
+
+.contact-section{
+    padding:80px 10%;
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.contact-info,
+.contact-form{
+    flex:1;
+    min-width:320px;
+}
+
+.contact-info h2,
+.contact-form h2{
+    color:#ffd700;
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.contact-info p{
+    margin-bottom:18px;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.contact-form button{
+    padding:15px;
+    background:#ffd700;
+    color:black;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background:white;
+}
+
+/* FAQ Section */
+
+.faq{
+    padding:80px 10%;
+    background:#081529;
+}
+
+.faq h2{
+    text-align:center;
+    color:#ffd700;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.faq-box{
+    max-width:900px;
+    margin:auto;
+}
+
+.faq-item{
+    background:#0b1f3a;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:10px;
+}
+
+.faq-item h3{
+    color:#ffd700;
+    margin-bottom:10px;
+}
+
+.faq-item p{
+    line-height:1.8;
+}
+

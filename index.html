@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Virat Kohli</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <!-- CSS File -->
+  <link rel="stylesheet" href="/css,file/style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Preloader -->
+
+  <div id="preloader">
+
+    <div class="loader"></div>
+
+    <h2>Loading...</h2>
+
+  </div>
+
+  <div id="progress-bar"></div>
+
+  <!-- Navbar -->
+  <nav>
+
+    <h1>Virat Kohli</h1>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="journey.html">Journey</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="achievements.html">Achievements</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" data-aos="fade-up" id="home">
+
+    <div class="hero-content">
+
+      <h2> <span id="typing"> King Kohli</span></h2>
+
+      <p>The Run Machine of India</p>
+
+      <a href="about.html" class="btn">Explore More</a>
+
+    </div>
+
+  </section>
+
+  <!-- About Section -->
+  <section class="about" data-aos="fade-right" id="about">
+
+    <h2>About Virat Kohli</h2>
+
+    <p>
+      Virat Kohli is one of the greatest cricketers in the world.
+      He is known for his aggressive batting style, fitness,
+      and leadership skills.
+    </p>
+
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats" data-aos="zoom-in" id="stats">
+
+    <h2>Career Stats</h2>
+
+    <table>
+
+      <tr>
+        <th>Format</th>
+        <th>Matches</th>
+        <th>Runs</th>
+        <th>100s</th>
+      </tr>
+
+      <tr>
+        <td>ODI</td>
+        <td>295</td>
+        <td>13848</td>
+        <td>50</td>
+      </tr>
+
+      <tr>
+        <td>Test</td>
+        <td>113</td>
+        <td>8848</td>
+        <td>29</td>
+      </tr>
+
+      <tr>
+        <td>T20</td>
+        <td>117</td>
+        <td>4037</td>
+        <td>1</td>
+      </tr>
+
+    </table>
+
+  </section>
+
+  <!-- Timeline Section -->
+
+  <section class="timeline" data-aos="fade-left" id="timeline">
+
+    <h2>Career Journey</h2>
+
+    <div class="timeline-box">
+
+      <div class="timeline-item">
+        <h3>2008</h3>
+        <p>Won U-19 Cricket World Cup for India.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>2013</h3>
+        <p>Became one of the best ODI batsmen.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>2017</h3>
+        <p>Became captain of Indian Cricket Team.</p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>2024</h3>
+        <p>Continued breaking international records.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Gallery Section -->
+
+  <section class="gallery" data-aos="zoom-in-up" id="gallery">
+
+    <h2>Virat Kohli Gallery</h2>
+
+    <div class="gallery-box">
+
+      <img src="images/virat3.jpg" alt="Virat">
+
+      <img src="images/virat1.png" alt="Virat">
+
+      <img src="images/virat1.jpg" alt="Virat">
+
+    </div>
+
+  </section>
+
+  <!-- Contact Section -->
+
+  <section class="contact" data-aos="fade-up" id="contact">
+
+    <h2>Contact</h2>
+
+    <form>
+
+      <input type="text" placeholder="Your Name">
+
+      <input type="email" placeholder="Your Email">
+
+      <textarea placeholder="Your Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+
+    <h2>Virat Kohli</h2>
+
+    <p>Fan Made Website | Designed with HTML CSS & JavaScript</p>
+
+    <div class="socials">
+
+      <a href="https://instagram.com/virat.kohli/" target="blank">Instagram</a>
+      <a href="https://twitter.com/virat.kohli/" target="blank">Twitter</a>
+      <a href="https://www.youtube.com/@Virat.Kohli18-v3m" target="blank">YouTube</a>
+
+    </div>
+
+<p>&copy; 2026 Virat Kohli Fan Website | All Rights Reserved</p>
+  </footer>
+
+
+
+
+  <!--------------------- Java acript ---------------------------------->
+
+  <button id="topBtn">↑</button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+
+    // Section Animation
+    const sections = document.querySelectorAll("section");
+
+    window.addEventListener("scroll", () => {
+
+      sections.forEach((section) => {
+
+        const sectionTop = section.getBoundingClientRect().top;
+
+        if (sectionTop < window.innerHeight - 100) {
+          section.classList.add("show");
+        }
+
+      });
+
+    });
+
+    // Top Button
+
+    const topBtn = document.getElementById("topBtn");
+
+    window.addEventListener("scroll", function () {
+
+      if (document.documentElement.scrollTop > 300) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+
+    });
+
+    topBtn.onclick = function () {
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    };
+
+    // Preloader
+
+    window.addEventListener("load", function () {
+
+      document.getElementById("preloader").style.display = "none";
+
+    });
+
+    // Progress Bar
+
+    window.addEventListener("scroll", function () {
+
+      let scrollTop = document.documentElement.scrollTop;
+
+      let scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+
+      let progress = (scrollTop / scrollHeight) * 100;
+
+      document.getElementById("progress-bar").style.width = progress + "%";
+
+    });
+
+
+
+
+
+    const text = [
+      "King Kohli",
+      "Run Machine",
+      "Chase Master",
+      "GOAT of Cricket"
+    ];
+
+    let index = 0;
+    let charIndex = 0;
+
+    function typeText() {
+
+      if (charIndex < text[index].length) {
+
+        document.getElementById("typing").innerHTML += text[index].charAt(charIndex);
+
+        charIndex++;
+
+        setTimeout(typeText, 100);
+
+      }
+
+      else {
+
+        setTimeout(eraseText, 1500);
+
+      }
+
+    }
+
+    function eraseText() {
+
+      if (charIndex > 0) {
+
+        document.getElementById("typing").innerHTML = text[index].substring(0, charIndex - 1);
+
+        charIndex--;
+
+        setTimeout(eraseText, 50);
+
+      }
+
+      else {
+
+        index++;
+
+        if (index >= text.length) {
+
+          index = 0;
+
+        }
+
+        setTimeout(typeText, 300);
+
+      }
+
+    }
+
+    typeText();
+
+
+
+
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+
+  </script>
+</body>
+
+</html>
